@@ -8,6 +8,6 @@
     "install-all": "cd bot && npm install && cd ../web\\ server && npm install"
   },
   "devDependencies": {
-    "concurrently": "^9.1.0"
+    "concurrently": "^9.2.5"
   }
 }
